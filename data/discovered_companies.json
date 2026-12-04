@@ -5,6 +5,7 @@
   "givedirectly",
   "manifest",
   "mattermost",
+  "novacredit",
   "odinlabs",
   "oklo"
  ],
@@ -24,6 +25,7 @@
   "livekit",
   "mastra",
   "oscilar",
+  "pear-vc",
   "river",
   "runway-ml",
   "sentilink",
