@@ -19,6 +19,7 @@
   "checkly",
   "clickhouse",
   "duck-duck-go",
+  "gdi",
   "hirehire",
   "jupus",
   "krakentech",
@@ -32,7 +33,8 @@
   "solace",
   "spruceid",
   "stream",
-  "turquoise-health"
+  "turquoise-health",
+  "zencastr"
  ],
  "workable": [
   "modash",

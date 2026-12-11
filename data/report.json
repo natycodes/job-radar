@@ -1,57 +1,57 @@
 {
- "generated_at": "2026-12-10T20:45:06.989907+00:00",
+ "generated_at": "2026-12-11T21:52:09.868058+00:00",
  "sources": {
   "Working Nomads": {
    "fetched": 24,
    "seconds": 0.1
   },
   "We Work Remotely": {
-   "fetched": 492,
-   "seconds": 0.3
+   "fetched": 491,
+   "seconds": 0.4
   },
   "Remotive": {
-   "fetched": 28,
+   "fetched": 26,
    "seconds": 0.5
   },
   "Remote OK": {
    "fetched": 100,
    "seconds": 0.7
   },
-  "Arbeitnow": {
-   "fetched": 100,
-   "seconds": 0.8
-  },
   "Hacker News": {
-   "fetched": 124,
-   "seconds": 1.9
+   "fetched": 130,
+   "seconds": 1.2
+  },
+  "Arbeitnow": {
+   "fetched": 88,
+   "seconds": 1.2
   },
   "Jobicy": {
    "fetched": 219,
-   "seconds": 2.7
+   "seconds": 2.1
   },
   "Himalayas": {
-   "fetched": 316,
-   "seconds": 3.6
+   "fetched": 305,
+   "seconds": 2.4
   },
   "Greenhouse company boards": {
    "boards": 77,
    "ok": 76,
-   "jobs": 9691
+   "jobs": 9746
   },
   "Lever company boards": {
    "boards": 13,
    "ok": 11,
-   "jobs": 743
+   "jobs": 748
   },
   "Ashby company boards": {
-   "boards": 71,
-   "ok": 69,
-   "jobs": 3653
+   "boards": 73,
+   "ok": 71,
+   "jobs": 3667
   },
   "Workable company boards": {
    "boards": 38,
    "ok": 38,
-   "jobs": 346
+   "jobs": 337
   }
  },
  "failed_boards": [
@@ -83,9 +83,9 @@
  ],
  "errors": [],
  "counts": {
-  "fetched": 15836,
-  "passed_filters": 28,
-  "shortlist": 28,
-  "new_today": 6
+  "fetched": 15881,
+  "passed_filters": 26,
+  "shortlist": 26,
+  "new_today": 4
  }
 }
