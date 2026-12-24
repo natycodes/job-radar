@@ -1,57 +1,57 @@
 {
- "generated_at": "2026-12-23T12:10:08.548810+00:00",
+ "generated_at": "2026-12-24T12:19:02.660540+00:00",
  "sources": {
   "Remotive": {
    "fetched": 24,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "Working Nomads": {
    "fetched": 25,
-   "seconds": 0.4
-  },
-  "We Work Remotely": {
-   "fetched": 379,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   "Remote OK": {
    "fetched": 100,
-   "seconds": 0.6
+   "seconds": 0.5
+  },
+  "We Work Remotely": {
+   "fetched": 371,
+   "seconds": 0.7
   },
   "Arbeitnow": {
-   "fetched": 96,
-   "seconds": 1.0
+   "fetched": 94,
+   "seconds": 0.9
   },
   "Hacker News": {
-   "fetched": 135,
-   "seconds": 1.4
+   "fetched": 134,
+   "seconds": 1.1
   },
   "Jobicy": {
-   "fetched": 217,
+   "fetched": 216,
    "seconds": 1.6
   },
   "Himalayas": {
-   "fetched": 332,
-   "seconds": 3.6
+   "fetched": 349,
+   "seconds": 1.8
   },
   "Greenhouse company boards": {
    "boards": 77,
-   "ok": 75,
-   "jobs": 9350
+   "ok": 74,
+   "jobs": 9322
   },
   "Lever company boards": {
    "boards": 13,
    "ok": 11,
-   "jobs": 783
+   "jobs": 779
   },
   "Ashby company boards": {
    "boards": 74,
    "ok": 70,
-   "jobs": 3580
+   "jobs": 3579
   },
   "Workable company boards": {
-   "boards": 38,
+   "boards": 37,
    "ok": 37,
-   "jobs": 259
+   "jobs": 260
   }
  },
  "failed_boards": [
@@ -77,6 +77,11 @@
   },
   {
    "ats": "greenhouse",
+   "token": "coursera",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "ats": "greenhouse",
    "token": "dagsterlabs",
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -94,18 +99,13 @@
    "ats": "lever",
    "token": "mistral",
    "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "ats": "workable",
-   "token": "modash",
-   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
  "errors": [],
  "counts": {
-  "fetched": 15280,
-  "passed_filters": 6,
-  "shortlist": 6,
+  "fetched": 15253,
+  "passed_filters": 5,
+  "shortlist": 5,
   "new_today": 0
  }
 }
