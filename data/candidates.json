@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T12:19:02.660540+00:00",
+ "generated_at": "2026-12-25T12:03:37.888500+00:00",
  "criteria": {
   "max_age_days": 8,
   "min_annual_usd": 12000
  },
  "counts": {
-  "fetched": 15253,
+  "fetched": 15181,
   "passed_filters": 5,
   "shortlist": 5,
-  "new_today": 0
+  "new_today": 1
  },
  "shortlist": [
   {
@@ -32,40 +32,11 @@
    ],
    "stack_score": 11,
    "annual_usd_estimate": null,
-   "age_days": 1.7,
-   "rank": 24.28,
+   "age_days": 2.7,
+   "rank": 23.29,
    "also_on": [],
    "id": "lemon io|senior react full stack developer",
    "first_seen": "2026-11-20",
-   "new_today": false
-  },
-  {
-   "source": "We Work Remotely",
-   "title": "Senior Software Engineer",
-   "company": "Collaboration.Ai",
-   "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "posted": "2026-12-16T18:35:56+00:00",
-   "location": "Anywhere in the World",
-   "description": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate with organizations across the defense ecosystem, helping them navigate complex challenges and drive transformative change. To learn more about us, visit collaboration.ai. Our Products NetworkOS NetworkOS is an AI-powered platform that aligns people, purpose, ideas, and expertise in real-time, generating actionable insights to propel movements forward. About the Role NetworkOS is our AI-powered platform for defense, public-sector, and regulated customers, and its backend runs on a Kotlin/Spring Boot monorepo. As a Senior Software Engineer, you'll own a set of those services: design them, build them, secure them, and run them in production. Our workflow has shifted left. Most of your time goes into writing designs your peers review before code is written, directing AI coding agents with clear specs, and verifying what they produce before it ships. You don't need to be an AI engineer to apply. You need to be a strong JVM backend engineer who already works this way, and we'll teach you the systems agents run on. Location: Remote, with a preference for candidates in the Twin Cities, MN are",
-   "salary": "",
-   "employment_type": "Full-Time",
-   "eligibility": "yes",
-   "eligibility_reason": "location: anywhere",
-   "stack_hits": [
-    "python",
-    "fastapi",
-    "postgresql",
-    "aws",
-    "docker",
-    "backend"
-   ],
-   "stack_score": 13,
-   "annual_usd_estimate": null,
-   "age_days": 7.7,
-   "rank": 22,
-   "also_on": [],
-   "id": "collaboration ai|senior software engineer",
-   "first_seen": "2026-12-17",
    "new_today": false
   },
   {
@@ -93,8 +64,8 @@
    ],
    "stack_score": 12,
    "annual_usd_estimate": null,
-   "age_days": 5.4,
-   "rank": 20.6,
+   "age_days": 6.4,
+   "rank": 20,
    "also_on": [],
    "id": "supabase|software engineer auth",
    "first_seen": "2026-12-19",
@@ -125,12 +96,37 @@
    ],
    "stack_score": 11,
    "annual_usd_estimate": null,
-   "age_days": 2.4,
-   "rank": 14.6,
+   "age_days": 3.4,
+   "rank": 13.61,
    "also_on": [],
    "id": "northflank|backend software engineer",
    "first_seen": "2026-12-22",
    "new_today": false
+  },
+  {
+   "source": "Arbeitnow",
+   "title": "Senior Software Engineer, Database Reliability",
+   "company": "LangChain",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+   "posted": "2026-12-25T09:40:13+00:00",
+   "location": "Remote",
+   "description": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at scale. We've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia, Benchmark, IVP, and CapitalG. As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry. More than 7,000 organizations rely on LangSmith, from fast-growing startups to Fortune 500 enterprises, including NVIDIA, Bridgewater, LinkedIn, Workday, and Rippling. We're just getting started on making high-performing agents easier to build and manage at scale. About The Role SmithDB is LangChain's database team. Only a handful of companies build their own database, and we're one of them. We build the storage and query layer behind LangSmith, purpose-built for AI observability and evaluation and designed to handle rapidly growing volumes of large, nested, long-running traces that agents produce. We're a small, fast-moving team of systems engineers tackling hard problems: storage layout, query execution, compaction and scaling toward",
+   "salary": "",
+   "employment_type": "Full Time",
+   "eligibility": "maybe",
+   "eligibility_reason": "location unclear: Remote",
+   "stack_hits": [
+    "python",
+    "postgres"
+   ],
+   "stack_score": 5,
+   "annual_usd_estimate": null,
+   "age_days": 0.1,
+   "rank": 11.9,
+   "also_on": [],
+   "id": "langchain|senior software engineer database reliability",
+   "first_seen": "2026-12-25",
+   "new_today": true
   },
   {
    "source": "Ashby (resend)",
@@ -152,8 +148,8 @@
    ],
    "stack_score": 9,
    "annual_usd_estimate": null,
-   "age_days": 5.7,
-   "rank": 11.33,
+   "age_days": 6.7,
+   "rank": 11,
    "also_on": [],
    "id": "resend|software engineer",
    "first_seen": "2026-12-19",
