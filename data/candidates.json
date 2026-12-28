@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T11:42:13.827708+00:00",
+ "generated_at": "2026-12-28T14:04:54.540886+00:00",
  "criteria": {
   "max_age_days": 8,
   "min_annual_usd": 12000
  },
  "counts": {
-  "fetched": 15126,
-  "passed_filters": 6,
-  "shortlist": 6,
-  "new_today": 3
+  "fetched": 15116,
+  "passed_filters": 5,
+  "shortlist": 5,
+  "new_today": 0
  },
  "shortlist": [
   {
@@ -32,8 +32,8 @@
    ],
    "stack_score": 11,
    "annual_usd_estimate": null,
-   "age_days": 4.7,
-   "rank": 21.3,
+   "age_days": 5.8,
+   "rank": 20.2,
    "also_on": [],
    "id": "lemon io|senior react full stack developer",
    "first_seen": "2026-11-20",
@@ -62,12 +62,12 @@
    ],
    "stack_score": 7,
    "annual_usd_estimate": null,
-   "age_days": 1.5,
-   "rank": 11.51,
+   "age_days": 2.6,
+   "rank": 10.41,
    "also_on": [],
    "id": "skycell ag|full stack software engineer",
    "first_seen": "2026-12-27",
-   "new_today": true
+   "new_today": false
   },
   {
    "source": "Jobicy",
@@ -90,12 +90,12 @@
    ],
    "stack_score": 5,
    "annual_usd_estimate": null,
-   "age_days": 1.0,
-   "rank": 10.99,
+   "age_days": 2.1,
+   "rank": 9.89,
    "also_on": [],
    "id": "nebius|senior software developer inference infrastructure token fac",
    "first_seen": "2026-12-27",
-   "new_today": true
+   "new_today": false
   },
   {
    "source": "Arbeitnow",
@@ -115,12 +115,12 @@
    ],
    "stack_score": 5,
    "annual_usd_estimate": null,
-   "age_days": 0.6,
-   "rank": 10.42,
+   "age_days": 1.7,
+   "rank": 9.32,
    "also_on": [],
    "id": "circuithub|software engineer operations research",
    "first_seen": "2026-12-27",
-   "new_today": true
+   "new_today": false
   },
   {
    "source": "Jobicy",
@@ -143,36 +143,11 @@
    ],
    "stack_score": 5,
    "annual_usd_estimate": null,
-   "age_days": 1.9,
-   "rank": 10.07,
+   "age_days": 3.0,
+   "rank": 8.97,
    "also_on": [],
    "id": "saas group|senior software engineer",
    "first_seen": "2026-12-26",
-   "new_today": false
-  },
-  {
-   "source": "Arbeitnow",
-   "title": "Senior Software Engineer, Database Reliability",
-   "company": "LangChain",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
-   "posted": "2026-12-25T09:40:13+00:00",
-   "location": "Remote",
-   "description": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at scale. We've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia, Benchmark, IVP, and CapitalG. As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry. More than 7,000 organizations rely on LangSmith, from fast-growing startups to Fortune 500 enterprises, including NVIDIA, Bridgewater, LinkedIn, Workday, and Rippling. We're just getting started on making high-performing agents easier to build and manage at scale. About The Role SmithDB is LangChain's database team. Only a handful of companies build their own database, and we're one of them. We build the storage and query layer behind LangSmith, purpose-built for AI observability and evaluation and designed to handle rapidly growing volumes of large, nested, long-running traces that agents produce. We're a small, fast-moving team of systems engineers tackling hard problems: storage layout, query execution, compaction and scaling toward",
-   "salary": "",
-   "employment_type": "Full Time",
-   "eligibility": "maybe",
-   "eligibility_reason": "location unclear: Remote",
-   "stack_hits": [
-    "python",
-    "postgres"
-   ],
-   "stack_score": 5,
-   "annual_usd_estimate": null,
-   "age_days": 2.1,
-   "rank": 9.92,
-   "also_on": [],
-   "id": "langchain|senior software engineer database reliability",
-   "first_seen": "2026-12-25",
    "new_today": false
   }
  ],
